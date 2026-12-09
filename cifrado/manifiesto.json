@@ -2,7 +2,7 @@
  "v": 1,
  "sal": "7d983e6dfe41df917679aa5a6df84fb1",
  "iteraciones": 600000,
- "comprobacion": "k1EYvYfIH1zVGbe0Da54xomu3nug9ytm+DL2HEMTPbR67r2oh0F9K6+LySRS",
+ "comprobacion": "sjNH7BPcaTFe7dBhbN15gqgENaVg0tu68T/d81hYBCK6Oi9S1Zyt4URSDrlI",
  "archivos": {
   "datos_redes.json": {
    "t": "2026-12-09 08:29",
@@ -33,7 +33,7 @@
    "kb": 12
   },
   "datos/facebook.json": {
-   "t": "2026-12-09 08:29",
+   "t": "2026-12-09 08:30",
    "kb": 71
   },
   "datos/ga.json": {
@@ -45,7 +45,7 @@
    "kb": 13
   },
   "datos/instagram.json": {
-   "t": "2026-12-09 08:29",
+   "t": "2026-12-09 08:30",
    "kb": 1
   },
   "datos/intradia_youtube.json": {
