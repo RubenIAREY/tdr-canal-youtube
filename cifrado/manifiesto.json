@@ -2,7 +2,7 @@
  "v": 1,
  "sal": "7d983e6dfe41df917679aa5a6df84fb1",
  "iteraciones": 600000,
- "comprobacion": "1KZKHGcL6vlmP1I/k8aUKxDfVEPS20IjePWq0hPXklOO/N1ZAzSdKVO47thL",
+ "comprobacion": "+fiBS66M1gW+5YgkMaeq7ukfqqDaxqJ9q0RNM2E5bSg3FFjYsBcwotenvapl",
  "archivos": {
   "datos_redes.json": {
    "t": "2026-12-22 14:01",
@@ -21,7 +21,7 @@
    "kb": 15
   },
   "datos/comentarios.json": {
-   "t": "2026-12-22 14:01",
+   "t": "2026-12-22 14:03",
    "kb": 36
   },
   "datos/eventos.json": {
@@ -65,9 +65,9 @@
    "kb": 12
   },
   "datos/urgente.json": {
-   "t": "2026-12-22 14:02",
+   "t": "2026-12-22 14:03",
    "kb": 5
   }
  },
- "actualizado": "2026-12-22 14:02"
+ "actualizado": "2026-12-22 14:03"
 }
