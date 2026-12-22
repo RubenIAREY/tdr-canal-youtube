@@ -2,10 +2,10 @@
  "v": 1,
  "sal": "7d983e6dfe41df917679aa5a6df84fb1",
  "iteraciones": 600000,
- "comprobacion": "GxSJiczvbh4KmrxZ8sioDbCL0MefGV0qsssgUE9rGNRaGMOhK+r8SobcTbxL",
+ "comprobacion": "gAequqqeAjb3IiaOcZuUpvWQAsh/mdAgT/TFcNy88SSBZr4t/qrHqjSEaVjl",
  "archivos": {
   "datos_redes.json": {
-   "t": "2026-12-22 13:46",
+   "t": "2026-12-22 13:54",
    "kb": 41
   },
   "datos/auditoria_seo.json": {
@@ -13,28 +13,28 @@
    "kb": 231
   },
   "datos/blog.json": {
-   "t": "2026-12-22 13:47",
+   "t": "2026-12-22 13:54",
    "kb": 94
   },
   "datos/calendario.json": {
-   "t": "2026-12-22 13:47",
+   "t": "2026-12-22 13:54",
    "kb": 15
   },
   "datos/comentarios.json": {
-   "t": "2026-12-22 13:49",
+   "t": "2026-12-22 13:54",
    "kb": 36
   },
   "datos/eventos.json": {
-   "t": "2026-12-22 13:46",
+   "t": "2026-12-22 13:54",
    "kb": 12
   },
   "datos/evolucion.json": {
-   "t": "2026-12-22 13:46",
+   "t": "2026-12-22 13:53",
    "kb": 13
   },
   "datos/facebook.json": {
-   "t": "2026-12-22 13:47",
-   "kb": 85
+   "t": "2026-12-22 13:54",
+   "kb": 48
   },
   "datos/ga.json": {
    "t": "2026-11-26 12:52",
@@ -45,11 +45,11 @@
    "kb": 13
   },
   "datos/instagram.json": {
-   "t": "2026-12-22 13:47",
+   "t": "2026-12-22 13:54",
    "kb": 1
   },
   "datos/intradia_youtube.json": {
-   "t": "2026-12-22 13:46",
+   "t": "2026-12-22 13:54",
    "kb": 2
   },
   "datos/perfil_horario.json": {
@@ -57,17 +57,17 @@
    "kb": 4
   },
   "datos/prediccion.json": {
-   "t": "2026-12-22 13:46",
+   "t": "2026-12-22 13:54",
    "kb": 129
   },
   "datos/tienda.json": {
-   "t": "2026-12-22 13:45",
+   "t": "2026-12-22 13:53",
    "kb": 12
   },
   "datos/urgente.json": {
-   "t": "2026-12-22 13:49",
+   "t": "2026-12-22 13:54",
    "kb": 5
   }
  },
- "actualizado": "2026-12-22 13:49"
+ "actualizado": "2026-12-22 13:54"
 }
